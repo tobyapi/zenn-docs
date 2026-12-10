@@ -6,6 +6,8 @@ topics: ["markdown","ai","typescript"]
 published: false
 ---
 
+この記事は [趣 Advent Calendar 2026](https://adventar.org/calendars/13589) の12日目の記事です。昨日11日目はjj氏の「」でした。趣がありますね。
+
 ## はじめに
 
 最近、私は複数のAIエージェントと会話したり、一緒に作業したりできるデスクトップアプリ「AIギルド」を開発しています。
