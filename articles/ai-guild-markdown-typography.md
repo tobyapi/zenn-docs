@@ -6,7 +6,7 @@ topics: ["markdown","ai","typescript"]
 published: true
 ---
 
-この記事は [趣 Advent Calendar 2026](https://adventar.org/calendars/13589) の12日目の記事です。昨日11日目はjjさんの「2026年 点字を習いました！」でした。趣がありますね。
+この記事は [趣 Advent Calendar 2026](https://adventar.org/calendars/13589) の11日目の記事です。昨日10日目はjjさんの「2026年 点字を習いました！」でした。趣がありますね。
 
 ## はじめに
 
