@@ -3,7 +3,7 @@ title: "AIが感情表現できる文字装飾をMarkdownに入れた"
 emoji: "🎭"
 type: "tech"
 topics: ["markdown","ai","typescript"]
-published: false
+published: true
 ---
 
 この記事は [趣 Advent Calendar 2026](https://adventar.org/calendars/13589) の12日目の記事です。昨日11日目はjjさんの「2026年 点字を習いました！」でした。趣がありますね。
